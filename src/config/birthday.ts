@@ -1,5 +1,5 @@
 // ✿ Personalize everything here — no other file needs editing.
-import songs from "@/assets/LANY-You.mp3";
+import songs from "@/assets/LANY-Stuck.mp3";
 
 export const birthday = {
   recipientName: "Dara",
